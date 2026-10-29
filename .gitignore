@@ -26,4 +26,7 @@ issues_todo
 /my_portfolio/settings_original.py
 /my_portfolio/settings_test.py
 
-# Testes
+# Tests
+
+# AI
+AGENTS.md
