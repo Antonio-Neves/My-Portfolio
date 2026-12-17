@@ -67,8 +67,8 @@ class ContactForm(forms.Form):
         contact_message = self.cleaned_data['contact_message']
 
         params: resend.Emails.SendParams = {
-            "from": "Portfolio <resend@aninformatica.com>",
-            "to": ["myportfolio@aninformatica.com"],
+            "from": "Portfolio <contato@antoniocalheirosneves.com>",
+            "to": ["contato@antoniocalheirosneves.com"],
             "reply_to": contact_email,
             "subject": f"New message from {contact_name}",
             "html": f"""
